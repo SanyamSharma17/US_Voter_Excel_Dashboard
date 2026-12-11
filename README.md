@@ -72,9 +72,9 @@ The dataset was provided by my mentor for learning and analysis purposes. It con
 4. The KPI cards and related calculations update automatically based on the selected filters.
 5. Select All in both dropdowns to view the overall data.
 
-## Project File
+## Dashboard Preview
 
-- [Download Excel Dashboard](US_Voter_Data_Analysis_Dashboard.xlsx)
+![US Voter Excel Dashboard](US_Voter_Dashboard.png)
 
 ## What I Learned
 
