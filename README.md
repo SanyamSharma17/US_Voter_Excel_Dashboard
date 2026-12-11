@@ -72,10 +72,6 @@ The dataset was provided by my mentor for learning and analysis purposes. It con
 4. The KPI cards and related calculations update automatically based on the selected filters.
 5. Select All in both dropdowns to view the overall data.
 
-## Dashboard Preview
-
-![US Voter Excel Dashboard](US_Voter_Dashboard.png)
-
 ## What I Learned
 
 Through this project, I improved my understanding of Excel formulas, dynamic calculations, data visualisation and dashboard development.
